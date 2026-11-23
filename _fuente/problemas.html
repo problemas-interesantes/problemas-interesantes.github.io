@@ -1512,6 +1512,36 @@
         </div>
       </details>
     </article>
+
+    <!-- ===================== 43 ===================== -->
+    <article class="problem" id="p43">
+      <div class="problem-head">
+        <span class="num">N.º 43</span>
+        <h3>Diagonales de las caras de un paralelepípedo</h3>
+        <span class="dif" title="Dificultad">★</span>
+      </div>
+      <div class="tags"><span class="tag">Geometría</span><span class="tag">Geometría afín</span></div>
+      <p>Desde un vértice de un paralelepípedo se trazan las diagonales de las tres caras que concurren en él, y cada una se prolonga en la mitad de su longitud. Mostrar que los tres puntos obtenidos y el vértice opuesto del paralelepípedo son coplanares.</p>
+      <details class="hint">
+        <summary>Pista</summary>
+        <div class="answer"><p>El enunciado solo habla de paralelismo, puntos medios y coplanaridad: es un problema afín. Conviene usar coordenadas oblicuas con origen en el vértice y las aristas como base.</p></div>
+      </details>
+      <details>
+        <summary>Ver solución</summary>
+        <div class="answer">
+          <p>Sea \(O\) el vértice y sean \(u, v, w\) los vectores de las tres aristas que salen de \(O\). El vértice opuesto es \(M = u + v + w\) y las diagonales de las caras son \(u+v\), \(u+w\), \(v+w\). Al prolongarlas en la mitad de su longitud se obtienen
+          \[ M_1 = \tfrac32 (v+w), \qquad M_2 = \tfrac32 (u+w), \qquad M_3 = \tfrac32 (u+v). \]
+          Sumando,
+          \[ M_1 + M_2 + M_3 = 3(u+v+w) = 3M, \qquad\text{es decir}\qquad M = \frac{M_1+M_2+M_3}{3}. \]</p>
+          <p>Además, \(M_2 - M_1 = \tfrac32(u-v)\) y \(M_3 - M_1 = \tfrac32(u-w)\) son linealmente independientes, así que \(M_1, M_2, M_3\) no están alineados y determinan un plano. Como \(M\) es el baricentro del triángulo \(M_1M_2M_3\), está en ese plano.</p>
+          <p>En coordenadas oblicuas, con \(M_1=(0,\tfrac32,\tfrac32)\), \(M_2=(\tfrac32,0,\tfrac32)\), \(M_3=(\tfrac32,\tfrac32,0)\), \(M=(1,1,1)\), lo mismo se lee en el determinante
+          \[ \begin{vmatrix} 0 & \tfrac32 & \tfrac32 & 1\\ \tfrac32 & 0 & \tfrac32 & 1\\ \tfrac32 & \tfrac32 & 0 & 1\\ 1 & 1 & 1 & 1 \end{vmatrix} = 0, \]
+          pues tres veces la última fila menos la suma de las otras tres da la fila nula.</p>
+          <p><em>Observación:</em> la conclusión es más fuerte que lo pedido: el vértice opuesto es el baricentro del triángulo formado por los tres puntos.</p>
+          <p><em>Para seguir pensando:</em> ¿qué pasa si cada diagonal se prolonga hasta \(t\) veces su longitud? Mostrar que el plano de los tres puntos corta la diagonal \(OM\) del paralelepípedo en \(\tfrac{2t}{3}M\). En particular, pasa por el vértice opuesto solo cuando \(t = \tfrac32\), lo que explica el «la mitad» del enunciado.</p>
+        </div>
+      </details>
+    </article>
   </section>
 
   <section id="acerca" class="about">

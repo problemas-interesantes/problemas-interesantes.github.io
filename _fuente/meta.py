@@ -126,4 +126,7 @@ META = {
  "p42": ("area-y-producto-de-los-lados",
   "Una versión más fuerte de la desigualdad de Weitzenböck: área y producto de los lados",
   "Probar que abc ≥ 8Δ^(3/2)/3^(3/4) en todo triángulo: el equilátero tiene área máxima con producto de lados fijo. Implica Weitzenböck. Con solución."),
+ "p43": ("diagonales-de-las-caras-de-un-paralelepipedo",
+  "Diagonales de las caras de un paralelepípedo: un problema de geometría afín",
+  "Se prolongan en su mitad las diagonales de tres caras de un paralelepípedo: los extremos y el vértice opuesto son coplanares. Con pista y solución."),
 }
