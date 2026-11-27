@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reconstruir un polígono a partir de los centros de los cuadrados sobre sus lados | Problemas Interesantes</title>
+<meta name="description" content="Construir un n-gono conociendo los centros de los cuadrados construidos sobre sus lados. Composición de giros, casos según n módulo 4 y van Aubel.">
+<link rel="canonical" href="https://problemas-interesantes.github.io/problemas/reconstruir-un-poligono-centros-de-cuadrados.html">
+<meta property="og:site_name" content="Problemas Interesantes">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reconstruir un polígono a partir de los centros de los cuadrados sobre sus lados | Problemas Interesantes">
+<meta property="og:description" content="Construir un n-gono conociendo los centros de los cuadrados construidos sobre sus lados. Composición de giros, casos según n módulo 4 y van Aubel.">
+<meta property="og:url" content="https://problemas-interesantes.github.io/problemas/reconstruir-un-poligono-centros-de-cuadrados.html">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css">
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+    options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea'] }
+  };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Reconstruir un polígono a partir de los centros de los cuadrados sobre sus lados", "headline": "Reconstruir un polígono a partir de los centros de los cuadrados sobre sus lados", "description": "Construir un n-gono conociendo los centros de los cuadrados construidos sobre sus lados. Composición de giros, casos según n módulo 4 y van Aubel.", "url": "https://problemas-interesantes.github.io/problemas/reconstruir-un-poligono-centros-de-cuadrados.html", "inLanguage": "es", "isAccessibleForFree": true, "learningResourceType": "Problema resuelto", "educationalLevel": "pide una idea", "about": [{"@type": "Thing", "name": "Geometría"}, {"@type": "Thing", "name": "Transformaciones"}, {"@type": "Thing", "name": "Números complejos"}], "keywords": "Geometría, Transformaciones, Números complejos, problema de matemática, problema resuelto", "dateModified": "2026-11-27", "isPartOf": {"@type": "WebSite", "name": "Problemas Interesantes", "url": "https://problemas-interesantes.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Problemas Interesantes", "item": "https://problemas-interesantes.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Geometría", "item": "https://problemas-interesantes.github.io/temas/geometria.html"}, {"@type": "ListItem", "position": 3, "name": "Reconstruir un polígono a partir de los centros de los cuadrados sobre sus lados"}]}</script>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="marca" href="../">Problemas Interesantes</a>
+  <nav>
+    <a href="../#indice">Índice</a>
+    <a href="../temas/">Temas</a>
+    <a href="../#acerca">Acerca</a>
+    <a href="../#contacto">Contacto</a>
+  </nav>
+</div></div>
+<div class="wrap">
+  <p class="migas"><a href="../">Inicio</a> › <a href="../temas/geometria.html">Geometría</a> › Problema N.º 44</p>
+  <article class="problem" id="problema">
+<div class="problem-head">
+<span class="num">N.º 44</span>
+<h1 class="ptitle">Reconstruir un polígono a partir de los centros de los cuadrados</h1>
+<span class="dif" title="Dificultad">★★</span>
+</div>
+<div class="tags"><a class="tag" href="../temas/geometria.html">Geometría</a><a class="tag" href="../temas/transformaciones.html">Transformaciones</a><a class="tag" href="../temas/numeros-complejos.html">Números complejos</a></div>
+<p>Sobre cada lado de un polígono \(A_1A_2\dots A_n\), \(n\ge3\), se construye exteriormente un cuadrado. Construir el polígono conociendo solamente los centros \(O_1,\dots,O_n\) de esos cuadrados (\(O_i\) es el centro del cuadrado construido sobre \(A_iA_{i+1}\), con \(A_{n+1}=A_1\)). Discutir según el resto de \(n\) módulo \(4\).</p>
+<details class="hint">
+<summary>Pista</summary>
+<div class="answer"><p>Girando \(A_1\) un ángulo recto alrededor de \(O_1\) se obtiene \(A_2\). Al dar la vuelta completa, \(A_1\) tiene que ser un punto fijo de una composición de \(n\) giros.</p></div>
+</details>
+<details>
+<summary>Ver solución</summary>
+<div class="answer">
+<p><strong>Convención.</strong> Recorremos el polígono en sentido antihorario y entendemos que el cuadrado sobre \(A_iA_{i+1}\) queda a la derecha del lado recorrido de \(A_i\) a \(A_{i+1}\); para un polígono convexo, son los cuadrados exteriores. Como \(O_i\) es el centro del cuadrado, \(O_iA_i=O_iA_{i+1}\) y el ángulo \(A_iO_iA_{i+1}\) es recto. Es decir, \(A_{i+1}=R_i(A_i)\), donde \(R_i\) es el giro de \(90^\circ\) en sentido horario con centro \(O_i\).</p>
+<p>Dando la vuelta, \(A_1\) es punto fijo de
+          \[ F=R_n\circ R_{n-1}\circ\dots\circ R_1 , \]
+          que es un movimiento directo de ángulo \(-n\cdot 90^\circ\). Todo depende de si ese ángulo es o no un múltiplo de \(360^\circ\), o sea, de si \(4\) divide a \(n\).</p>
+<p>En números complejos (letras minúsculas para los afijos), \(a_{i+1}-o_i=-i\,(a_i-o_i)\), es decir \(a_{i+1}=-i\,a_i+(1+i)\,o_i\). Componiendo,
+          \[ F(z)=(-i)^n z+(1+i)\sum_{k=1}^{n}(-i)^{\,n-k}\,o_k . \]</p>
+<p>• <strong>\(n\equiv1,2,3 \pmod 4\):</strong> \((-i)^n\ne1\) y \(F\) es un giro no trivial: de \(-90^\circ\), una simetría central o un giro de \(+90^\circ\), respectivamente. Tiene un único punto fijo, su centro, que es el único candidato para \(A_1\):
+          \[ a_1=\frac{1+i}{1-(-i)^n}\sum_{k=1}^{n}(-i)^{\,n-k}\,o_k . \]
+          Por ejemplo, para \(n\equiv1\) queda \(a_1=\sum_k(-i)^{n-k}o_k\). Los demás vértices se obtienen girando sucesivamente, y por construcción el polígono cierra.<br/>
+          • <strong>\(n\equiv0 \pmod 4\):</strong> \((-i)^n=1\) y \(F\) es una traslación. Si no es la identidad, no tiene puntos fijos y el problema no tiene solución. Si es la identidad, cualquier punto sirve como \(A_1\) y hay infinitas soluciones. La condición es
+          \[ \sum_{k=1}^{n} i^{k}\,o_k=0 . \]</p>
+<p><strong>Construcción con regla y compás.</strong> Se toma un punto auxiliar \(X\) y se construye \(F(X)\) haciendo los \(n\) giros de \(90^\circ\). Si \(F\) es un giro de \(\pm90^\circ\), su centro es el vértice del ángulo recto del triángulo rectángulo isósceles de hipotenusa \(XF(X)\), del lado que corresponde al sentido del giro. Si es una simetría central, su centro es el punto medio de \(XF(X)\). Si \(4\mid n\), basta mirar si \(F(X)=X\).</p>
+<p><strong>Advertencia.</strong> El punto \(A_1\) siempre existe cuando \(4\nmid n\), pero el polígono que se obtiene puede cruzarse o no ser convexo. Además, si \(A_i=O_i\) el lado \(A_iA_{i+1}\) degenera en un punto. Con la convención de arriba (cuadrado a la derecha de cada lado recorrido), el polígono construido es la única solución. Si se exige además que sea convexo, puede no haber solución.</p>
+<p><em>El caso \(n=4\):</em> la condición \(i\,o_1-o_2-i\,o_3+o_4=0\) se escribe \(o_4-o_2=i\,(o_3-o_1)\): los segmentos \(O_1O_3\) y \(O_2O_4\) son iguales y perpendiculares. Así, cuatro puntos son centros de cuadrados sobre los lados de algún cuadrilátero si y solo si cumplen esa condición, y en ese caso hay infinitos cuadriláteros. En particular, para todo cuadrilátero los segmentos que unen los centros de cuadrados opuestos son iguales y perpendiculares: es el teorema de van Aubel.</p>
+<p><em>Para seguir pensando:</em> hacer lo mismo con triángulos equiláteros construidos exteriormente sobre los lados, conociendo sus centros. Ahora los giros son de \(120^\circ\) y hay que discutir según el resto de \(n\) módulo \(3\). ¿Qué dice el caso \(n=3\)?</p>
+</div>
+</details>
+</article>
+  <nav class="pasos" aria-label="Otros problemas"><a href="diagonales-de-las-caras-de-un-paralelepipedo.html">← N.º 43: Diagonales de las caras de un paralelepípedo</a></nav>
+  <section class="relacionados"><h2>Problemas relacionados</h2><ul><li><a href="incentros-de-un-cuadrilatero-inscripto.html">N.º 40 · Incentros y baricentros de un cuadrilátero inscripto</a> <span class="dif">★★</span></li><li><a href="triangulos-equilateros-sobre-los-lados.html">N.º 36 · Triángulos equiláteros sobre los lados</a> <span class="dif">★★★</span></li><li><a href="triangulos-semejantes-inscriptos.html">N.º 35 · Triángulos semejantes inscriptos</a> <span class="dif">★★</span></li><li><a href="reconstruir-un-poligono.html">N.º 32 · Reconstruir un polígono</a> <span class="dif">★★</span></li><li><a href="diagonales-de-las-caras-de-un-paralelepipedo.html">N.º 43 · Diagonales de las caras de un paralelepípedo</a> <span class="dif">★</span></li></ul></section>
+  <footer>
+    Problemas Interesantes · Problemas de matemática con pista y solución ·
+    <a href="mailto:problemasinteresantes@gmail.com" style="color:inherit">problemasinteresantes@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>

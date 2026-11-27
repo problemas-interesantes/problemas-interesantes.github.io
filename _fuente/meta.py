@@ -129,4 +129,7 @@ META = {
  "p43": ("diagonales-de-las-caras-de-un-paralelepipedo",
   "Diagonales de las caras de un paralelepípedo: un problema de geometría afín",
   "Se prolongan en su mitad las diagonales de tres caras de un paralelepípedo: los extremos y el vértice opuesto son coplanares. Con pista y solución."),
+ "p44": ("reconstruir-un-poligono-centros-de-cuadrados",
+  "Reconstruir un polígono a partir de los centros de los cuadrados sobre sus lados",
+  "Construir un n-gono conociendo los centros de los cuadrados construidos sobre sus lados. Composición de giros, casos según n módulo 4 y van Aubel."),
 }
