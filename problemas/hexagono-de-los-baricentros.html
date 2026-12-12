@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El hexágono de los baricentros de seis puntos | Problemas Interesantes</title>
+<meta name="description" content="Los baricentros de los triángulos ABC, BCD, …, FAB forman un hexágono con lados opuestos paralelos e iguales. Geometría afín con vectores, resuelto.">
+<link rel="canonical" href="https://problemas-interesantes.github.io/problemas/hexagono-de-los-baricentros.html">
+<meta property="og:site_name" content="Problemas Interesantes">
+<meta property="og:type" content="article">
+<meta property="og:title" content="El hexágono de los baricentros de seis puntos | Problemas Interesantes">
+<meta property="og:description" content="Los baricentros de los triángulos ABC, BCD, …, FAB forman un hexágono con lados opuestos paralelos e iguales. Geometría afín con vectores, resuelto.">
+<meta property="og:url" content="https://problemas-interesantes.github.io/problemas/hexagono-de-los-baricentros.html">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css">
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+    options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea'] }
+  };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "El hexágono de los baricentros de seis puntos", "headline": "El hexágono de los baricentros de seis puntos", "description": "Los baricentros de los triángulos ABC, BCD, …, FAB forman un hexágono con lados opuestos paralelos e iguales. Geometría afín con vectores, resuelto.", "url": "https://problemas-interesantes.github.io/problemas/hexagono-de-los-baricentros.html", "inLanguage": "es", "isAccessibleForFree": true, "learningResourceType": "Problema resuelto", "educationalLevel": "accesible", "about": [{"@type": "Thing", "name": "Geometría"}, {"@type": "Thing", "name": "Geometría afín"}], "keywords": "Geometría, Geometría afín, problema de matemática, problema resuelto", "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "Problemas Interesantes", "url": "https://problemas-interesantes.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Problemas Interesantes", "item": "https://problemas-interesantes.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Geometría", "item": "https://problemas-interesantes.github.io/temas/geometria.html"}, {"@type": "ListItem", "position": 3, "name": "El hexágono de los baricentros de seis puntos"}]}</script>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="marca" href="../">Problemas Interesantes</a>
+  <nav>
+    <a href="../#indice">Índice</a>
+    <a href="../temas/">Temas</a>
+    <a href="../#acerca">Acerca</a>
+    <a href="../#contacto">Contacto</a>
+  </nav>
+</div></div>
+<div class="wrap">
+  <p class="migas"><a href="../">Inicio</a> › <a href="../temas/geometria.html">Geometría</a> › Problema N.º 45</p>
+  <article class="problem" id="problema">
+<div class="problem-head">
+<span class="num">N.º 45</span>
+<h1 class="ptitle">El hexágono de los baricentros</h1>
+<span class="dif" title="Dificultad">★</span>
+</div>
+<div class="tags"><a class="tag" href="../temas/geometria.html">Geometría</a><a class="tag" href="../temas/geometria-afin.html">Geometría afín</a></div>
+<p>Se consideran seis puntos \(A, B, C, D, E, F\). Demostrar que los baricentros de los triángulos \(ABC\), \(BCD\), \(CDE\), \(DEF\), \(EFA\) y \(FAB\) son vértices de un hexágono cuyos lados opuestos son paralelos e iguales.</p>
+<details class="hint">
+<summary>Pista</summary>
+<div class="answer"><p>Escribir cada baricentro como promedio de vectores y calcular los lados del hexágono como diferencias: casi todo se cancela.</p></div>
+</details>
+<details>
+<summary>Ver solución</summary>
+<div class="answer">
+<p>Llamamos \(A_1,\dots,A_6\) a los puntos, con índices módulo \(6\). Fijamos un origen \(O\) y escribimos \(a_i = A_i - O\). El baricentro del triángulo \(A_iA_{i+1}A_{i+2}\) es
+          \[ G_i = O + \frac{a_i + a_{i+1} + a_{i+2}}{3}. \]</p>
+<p>Un par de lados opuestos del hexágono \(G_1G_2\dots G_6\) son \(G_iG_{i+1}\) y \(G_{i+3}G_{i+4}\). Se tiene
+          \[ G_{i+1} - G_i = \frac{a_{i+3} - a_i}{3}, \qquad G_{i+4} - G_{i+3} = \frac{a_{i+6} - a_{i+3}}{3} = \frac{a_i - a_{i+3}}{3}. \]
+          Los dos vectores son opuestos, así que los lados son paralelos y de igual longitud.</p>
+<p><em>Observación:</em> la propiedad vale para seis puntos cualesquiera del espacio, y en general el hexágono no es plano. Como
+          \[ (G_i - O) + (G_{i+3} - O) = \frac{a_1 + \dots + a_6}{3} \]
+          no depende de \(i\), el hexágono es simétrico respecto del baricentro de los seis puntos. En particular, cada par de lados opuestos determina un paralelogramo \(G_iG_{i+1}G_{i+3}G_{i+4}\), y hay tres de ellos.</p>
+<p><em>Para seguir pensando:</em> con \(2m\) puntos \(A_1,\dots,A_{2m}\), se toman los baricentros de \(k\) puntos consecutivos. Mostrar que el \(2m\)-gono que se obtiene tiene, para cualquier elección de los puntos, lados opuestos paralelos e iguales si y solo si \(k=m\).</p>
+</div>
+</details>
+</article>
+  <nav class="pasos" aria-label="Otros problemas"><a href="reconstruir-un-poligono-centros-de-cuadrados.html">← N.º 44: Reconstruir un polígono a partir de los centros de los cuadrados</a></nav>
+  <section class="relacionados"><h2>Problemas relacionados</h2><ul><li><a href="diagonales-de-las-caras-de-un-paralelepipedo.html">N.º 43 · Diagonales de las caras de un paralelepípedo</a> <span class="dif">★</span></li><li><a href="reconstruir-un-poligono-centros-de-cuadrados.html">N.º 44 · Reconstruir un polígono a partir de los centros de los cuadrados</a> <span class="dif">★★</span></li><li><a href="area-y-producto-de-los-lados.html">N.º 42 · Área y producto de los lados de un triángulo</a> <span class="dif">★★</span></li><li><a href="incentros-de-un-cuadrilatero-inscripto.html">N.º 40 · Incentros y baricentros de un cuadrilátero inscripto</a> <span class="dif">★★</span></li><li><a href="billar-circular-dos-rebotes.html">N.º 39 · Billar circular</a> <span class="dif">★★</span></li></ul></section>
+  <footer>
+    Problemas Interesantes · Problemas de matemática con pista y solución ·
+    <a href="mailto:problemasinteresantes@gmail.com" style="color:inherit">problemasinteresantes@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>

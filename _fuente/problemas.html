@@ -1575,6 +1575,33 @@
         </div>
       </details>
     </article>
+    <article class="problem" id="p45">
+      <div class="problem-head">
+        <span class="num">N.º 45</span>
+        <h3>El hexágono de los baricentros</h3>
+        <span class="dif" title="Dificultad">★</span>
+      </div>
+      <div class="tags"><span class="tag">Geometría</span><span class="tag">Geometría afín</span></div>
+      <p>Se consideran seis puntos \(A, B, C, D, E, F\). Demostrar que los baricentros de los triángulos \(ABC\), \(BCD\), \(CDE\), \(DEF\), \(EFA\) y \(FAB\) son vértices de un hexágono cuyos lados opuestos son paralelos e iguales.</p>
+      <details class="hint">
+        <summary>Pista</summary>
+        <div class="answer"><p>Escribir cada baricentro como promedio de vectores y calcular los lados del hexágono como diferencias: casi todo se cancela.</p></div>
+      </details>
+      <details>
+        <summary>Ver solución</summary>
+        <div class="answer">
+          <p>Llamamos \(A_1,\dots,A_6\) a los puntos, con índices módulo \(6\). Fijamos un origen \(O\) y escribimos \(a_i = A_i - O\). El baricentro del triángulo \(A_iA_{i+1}A_{i+2}\) es
+          \[ G_i = O + \frac{a_i + a_{i+1} + a_{i+2}}{3}. \]</p>
+          <p>Un par de lados opuestos del hexágono \(G_1G_2\dots G_6\) son \(G_iG_{i+1}\) y \(G_{i+3}G_{i+4}\). Se tiene
+          \[ G_{i+1} - G_i = \frac{a_{i+3} - a_i}{3}, \qquad G_{i+4} - G_{i+3} = \frac{a_{i+6} - a_{i+3}}{3} = \frac{a_i - a_{i+3}}{3}. \]
+          Los dos vectores son opuestos, así que los lados son paralelos y de igual longitud.</p>
+          <p><em>Observación:</em> la propiedad vale para seis puntos cualesquiera del espacio, y en general el hexágono no es plano. Como
+          \[ (G_i - O) + (G_{i+3} - O) = \frac{a_1 + \dots + a_6}{3} \]
+          no depende de \(i\), el hexágono es simétrico respecto del baricentro de los seis puntos. En particular, cada par de lados opuestos determina un paralelogramo \(G_iG_{i+1}G_{i+3}G_{i+4}\), y hay tres de ellos.</p>
+          <p><em>Para seguir pensando:</em> con \(2m\) puntos \(A_1,\dots,A_{2m}\), se toman los baricentros de \(k\) puntos consecutivos. Mostrar que el \(2m\)-gono que se obtiene tiene, para cualquier elección de los puntos, lados opuestos paralelos e iguales si y solo si \(k=m\).</p>
+        </div>
+      </details>
+    </article>
   </section>
 
   <section id="acerca" class="about">

@@ -132,4 +132,7 @@ META = {
  "p44": ("reconstruir-un-poligono-centros-de-cuadrados",
   "Reconstruir un polígono a partir de los centros de los cuadrados sobre sus lados",
   "Construir un n-gono conociendo los centros de los cuadrados construidos sobre sus lados. Composición de giros, casos según n módulo 4 y van Aubel."),
+ "p45": ("hexagono-de-los-baricentros",
+  "El hexágono de los baricentros de seis puntos",
+  "Los baricentros de los triángulos ABC, BCD, …, FAB forman un hexágono con lados opuestos paralelos e iguales. Geometría afín con vectores, resuelto."),
 }
